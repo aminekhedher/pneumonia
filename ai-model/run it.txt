@@ -1,0 +1,2 @@
+# From ai-model\scripts folder, go UP one level with ..\
+python test_model.py "..\models\cnn_baseline_best.h5" "..\..\data\chest_xray\test\PNEUMONIA\person1_virus_6.jpeg"
