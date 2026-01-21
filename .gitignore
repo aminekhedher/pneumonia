@@ -51,7 +51,6 @@ yarn-error.log*
 # Data and Models
 ai-model/data/
 ai-model/models/*.h5
-!ai-model/models/efficientnet_*.h5
 
 # OS
 .DS_Store
